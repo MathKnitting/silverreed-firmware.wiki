@@ -1,4 +1,4 @@
 [[Home]]
 [[silverreed]]
-[[hardware/hardware]]
+[hardware](hardware)
 [[ayab / ayab]]
