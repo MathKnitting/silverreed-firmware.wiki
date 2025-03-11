@@ -1,4 +1,4 @@
 [[Home]]
-[[silverreed/Silver-Reed-Knitting-Machine]]
+[[silverreed]]
 [[hardware/hardware]]
 [[ayab/ayab]]
