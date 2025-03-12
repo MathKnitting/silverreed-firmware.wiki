@@ -27,6 +27,10 @@ This version 0 is only a MVP to be able to develop and test the firmware. It is 
     * 7 (5V) into + column of the bread board
     * 8 (GND) into GND pin of the Arduino
     * the remaining male-male wire from + column of the breadboard to the Arduino's 5V pin.
+4. Plug the carriage wire to the female 7pin connector
+5. Plug the arduino to USB
+6. Flash the arduino with firmware (TODO document how to do)
+7. Run Ayab (V1) and launch a knitting
 
 ## TODO list for next versions
 - handle 16V input signals
