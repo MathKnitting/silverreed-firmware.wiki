@@ -1,7 +1,8 @@
 [[Home]]
 
-[hardware](Hardware)
+[AYAB-interface](Ayab Interface)
 
 [hardware](Hardware)
 
-[hardware](Hardware)
+[carriage](Silver Reed Carriage)
+[resources](Resources)
