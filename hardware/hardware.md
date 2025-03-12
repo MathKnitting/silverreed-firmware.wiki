@@ -2,8 +2,8 @@
 
 ## Version 0
 
-[!WARNING] 
-This version 0 is only a MVP to be able to develop and test the firmware. It is missing features, like 16V powering of the solenoids.
+> [!WARNING] 
+> This version 0 is only a MVP to be able to develop and test the firmware. It is missing features, like 16V powering of the solenoids.
 
 ### Required equipment
 - An official arduino UNO (official arduino is required, tests failed on elegoo ones)
