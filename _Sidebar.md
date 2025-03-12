@@ -1,6 +1,6 @@
 [[Home]]
 
-[AYAB-interface](Ayab Interface)
+[ayab](Ayab Interface)
 
 [hardware](Hardware)
 
