@@ -4,5 +4,5 @@
 
 [hardware](Hardware)
 
-[carriage](Silver Reed Carriage)
+[silverreed](Silver Reed Carriage)
 [resources](Resources)
